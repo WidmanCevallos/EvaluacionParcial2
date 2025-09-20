@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:data\\serverdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\models\\nino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:models\\nino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\models\\cuidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:models\\cuidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\models\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:models\\asignacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\controllers\\asignacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:controllers\\asignacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\controllers\\cuidadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:controllers\\cuidadorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\controllers\\ninocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:controllers\\ninocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|c:\\users\\asus\\documents\\pruebap2\\backend\\migrations\\20250919191534_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF9308A-FC9F-4B67-ACC8-C8F331D8C1B0}|backend.csproj|solutionrelative:migrations\\20250919191534_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250919191534_inicial.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Migrations\\20250919191534_inicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250919191534_inicial.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Migrations\\20250919191534_inicial.cs",
+              "RelativeToolTip": "Migrations\\20250919191534_inicial.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:15:35.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NinoController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\NinoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NinoController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\NinoController.cs",
+              "RelativeToolTip": "Controllers\\NinoController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:10:07.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CuidadorController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\CuidadorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CuidadorController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\CuidadorController.cs",
+              "RelativeToolTip": "Controllers\\CuidadorController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:09:20.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AsignacionController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\AsignacionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AsignacionController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Controllers\\AsignacionController.cs",
+              "RelativeToolTip": "Controllers\\AsignacionController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:07:55.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Asignacion.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Asignacion.cs",
+              "RelativeDocumentMoniker": "Models\\Asignacion.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Asignacion.cs",
+              "RelativeToolTip": "Models\\Asignacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:06:03.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cuidador.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Cuidador.cs",
+              "RelativeDocumentMoniker": "Models\\Cuidador.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Cuidador.cs",
+              "RelativeToolTip": "Models\\Cuidador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:05:39.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nino.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Nino.cs",
+              "RelativeDocumentMoniker": "Models\\Nino.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Models\\Nino.cs",
+              "RelativeToolTip": "Models\\Nino.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:04:24.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "backend.csproj",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\backend.csproj",
+              "RelativeDocumentMoniker": "backend.csproj",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\backend.csproj",
+              "RelativeToolTip": "backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T19:03:49.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Data\\ServerDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ServerDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Data\\ServerDbContext.cs",
+              "RelativeToolTip": "Data\\ServerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T18:56:54.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\PruebaP2\\backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T18:52:32.284Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
